@@ -1,0 +1,1 @@
+You can try the plugin at [[http://dthies.github.io/tinymce4-mathslate]].
